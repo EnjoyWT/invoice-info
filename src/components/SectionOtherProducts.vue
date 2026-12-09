@@ -7,7 +7,7 @@
       <p class="mt-4 max-w-2xl mx-auto text-base leading-relaxed text-apple-gray">
         开通任一 Pro 套餐后，使用同一账号即可在已接入的其他工具中享受通用会员权益，无需重复购买。
       </p>
-      <div class="mt-10 md:mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3 max-w-4xl mx-auto">
+      <div class="mt-10 md:mt-14 grid gap-6 md:grid-cols-2 max-w-4xl mx-auto">
         <div
           v-for="product in products"
           :key="product.name"
@@ -46,6 +46,15 @@
 
 <script setup>
 const products = [
+  {
+    name: 'PDF 在线签',
+    image: '/pdf-sign.svg',
+    alt: 'PDF 在线签图标',
+    imageClass: 'bg-white/60 object-contain p-6',
+    desc: '发送 PDF 请对方签字，也可在线签署收到的文件。使用发票助手的同一账号登录，即可共享 Pro 权益。',
+    action: '打开 PDF 在线签 →',
+    href: 'https://sign.yoloxy.com/',
+  },
   {
     name: 'Mac 动态壁纸软件',
     image: '/WechatIMG228662.jpg',

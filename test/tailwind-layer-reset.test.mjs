@@ -185,8 +185,8 @@ if (otherProducts.includes('[产品 A 名称]') || otherProducts.includes('[产�
   throw new Error('SectionOtherProducts should not include placeholder products.')
 }
 
-if ((otherProducts.match(/name:/g) || []).length !== 3) {
-  throw new Error('SectionOtherProducts should include exactly three products.')
+if (!otherProducts.includes("name: 'PDF 在线签'") || !otherProducts.includes("href: 'https://sign.yoloxy.com/'")) {
+  throw new Error('SectionOtherProducts should link to the live PDF signing tool.')
 }
 
 if (!otherProducts.includes("href: 'https://zj.yoloxy.com'")) {
